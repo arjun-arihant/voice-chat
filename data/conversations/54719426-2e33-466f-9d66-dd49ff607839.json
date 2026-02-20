@@ -1,0 +1,47 @@
+{
+  "session_id": "54719426-2e33-466f-9d66-dd49ff607839",
+  "timestamp": "2026-02-20T23:59:50.139143",
+  "summary": "",
+  "history": [
+    {
+      "role": "user",
+      "content": "."
+    },
+    {
+      "role": "assistant",
+      "content": "How can I help you today"
+    },
+    {
+      "role": "user",
+      "content": "Hi, I am audible."
+    },
+    {
+      "role": "assistant",
+      "content": "It's nice to meet you, Audible. Is there something I can help you with or would you like to chat?"
+    },
+    {
+      "role": "user",
+      "content": "I would just like to chat"
+    },
+    {
+      "role": "assistant",
+      "content": "That sounds like fun. How's your day going so far?"
+    },
+    {
+      "role": "user",
+      "content": "Thank you."
+    },
+    {
+      "role": "assistant",
+      "content": "You're welcome. Is there something on your mind that you'd like to talk about, or do you have any hobbies or interests you'd like to discuss?"
+    },
+    {
+      "role": "user",
+      "content": "I like creating AI applications."
+    },
+    {
+      "role": "assistant",
+      "content": "That's really cool. Creating AI applications can be a fascinating and rewarding field. What kind of AI applications are you interested in creating, such as chatbots, image recognition, or something else?"
+    }
+  ]
+}

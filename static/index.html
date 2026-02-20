@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-width=1.0">
+    <title>Voice Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Voice Assistant</h1>
+            <div id="status-indicator" class="status idle">Idle</div>
+            <div class="controls">
+                <button id="mic-toggle" class="btn primary">Start Microphone</button>
+            </div>
+        </header>
+
+        <main>
+            <div class="chat-container" id="chat-container">
+                <!-- Messages will appear here -->
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <section class="settings">
+                <h2>Settings</h2>
+                <div class="setting-item">
+                    <label for="temperature">Temperature</label>
+                    <input type="range" id="temperature" min="0" max="1" step="0.1" value="0.7">
+                </div>
+            </section>
+            
+            <section class="rag">
+                <h2>Knowledge Base</h2>
+                <form id="upload-form">
+                    <input type="file" id="file-upload" accept=".txt,.md">
+                    <button type="submit" class="btn secondary">Upload Document</button>
+                </form>
+                <div id="upload-status"></div>
+            </section>
+        </aside>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

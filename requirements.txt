@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+websockets
+httpx
+groq
+python-dotenv
+sounddevice
+numpy
+sentence-transformers
+faiss-cpu
+pydantic
+soundfile
+python-multipart
